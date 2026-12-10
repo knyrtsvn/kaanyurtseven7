@@ -1,30 +1,36 @@
-👋 Hi, I'm Kaan Yurtseven!
-🤖 Robotics & Artificial Intelligence Student
+Kaan Yurtseven
+Robotics and Artificial Intelligence Student
 
-I'm a student at Bartın University, studying Robotics and Artificial Intelligence.
+I am a student at Bartın University, studying Robotics and Artificial Intelligence.
 
-I'm currently learning programming and developing my skills in:
+I am currently developing my knowledge and skills in software development, database management, and artificial intelligence.
 
-🐍 Python
-🗄️ MySQL
-🤖 Robotics
-🧠 Artificial Intelligence
-🌱 Currently Learning
-Python programming
-Database management with MySQL
-Problem solving and software development
-🎯 My Goals
-Improve my programming skills
-Build real-world projects
-Explore Artificial Intelligence and Robotics
-Become a successful software developer
-🛠️ Technologies I'm Learning
+Education
+Bartın University
+Robotics and Artificial Intelligence
+Currently Learning
+Python
+MySQL
+Programming Fundamentals
+Database Management
+Artificial Intelligence
+Technical Interests
+Robotics
+Artificial Intelligence
+Software Development
+Database Systems
+Technologies
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,mysql,git,github" />
 </p>
 
-📫 Connect With Me
-GitHub: @kaanyurtseven7
+Goals
+Improve my programming skills.
+Develop practical software projects.
+Gain experience in robotics and artificial intelligence.
+Continuously learn new technologies.
+Contact
+GitHub: kaanyurtseven7
 
-⭐ Always learning, always improving!
+Learning, developing, and improving every day.
