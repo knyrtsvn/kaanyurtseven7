@@ -31,6 +31,6 @@ Develop practical software projects.
 Gain experience in robotics and artificial intelligence.
 Continuously learn new technologies.
 Contact
-GitHub: kaanyurtseven7
+GitHub: knyrtsvn
 
 Learning, developing, and improving every day.
