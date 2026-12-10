@@ -1,16 +1,30 @@
-## Hi there 👋
+👋 Hi, I'm Kaan Yurtseven!
+🤖 Robotics & Artificial Intelligence Student
 
-<!--
-**kaanyurtseven7/kaanyurtseven7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student at Bartın University, studying Robotics and Artificial Intelligence.
 
-Here are some ideas to get you started:
+I'm currently learning programming and developing my skills in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🐍 Python
+🗄️ MySQL
+🤖 Robotics
+🧠 Artificial Intelligence
+🌱 Currently Learning
+Python programming
+Database management with MySQL
+Problem solving and software development
+🎯 My Goals
+Improve my programming skills
+Build real-world projects
+Explore Artificial Intelligence and Robotics
+Become a successful software developer
+🛠️ Technologies I'm Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github" />
+</p>
+
+📫 Connect With Me
+GitHub: @kaanyurtseven7
+
+⭐ Always learning, always improving!
